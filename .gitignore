@@ -1,0 +1,22 @@
+# Secrets
+.env
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Runtime cache / artifacts
+code/cache/
+code/**/cache/
+*.log
+
+# Local prediction outputs (final output.csv is uploaded separately, not committed)
+/output.csv
+code/output.csv
+sample_pred*.csv
+
+code.zip
